@@ -1,6 +1,8 @@
 <!-- BANNER ANIMADO SUPERIOR -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Montabesz&fontSize=70&fontColor=00f5d4&animation=fadeIn&fontAlignY=38&desc=Benjamín%20Montanares%20|%20Full-Stack%20%26%20Mobile%20Developer&descAlignY=62&descSize=18" width="100%" />
+  <a href="https://www.linkedin.com/in/benjamin-montanares-20b59744a/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Benjamín_Montanares-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </div>
 
 <!-- TEXTO ANIMADO ESTILO TERMINAL -->
