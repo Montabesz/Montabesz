@@ -50,10 +50,79 @@
 
 ### `>_` Proyectos Destacados
 
-- **🍰 Pastelería Mil Sabores (Full-Stack E-Commerce)** — Plataforma con React, Vite, Bootstrap, Axios y Vitest conectada a Spring Boot + JWT. Módulo de productos, validación de RUT (Módulo 11), descuentos y control de roles.
-- **📱 BIOSURApp (Android + Spring Boot)** — App móvil en Kotlin, Jetpack Compose, Room y Retrofit para registro en terreno (horas, equipos, fotos y GPS) con soporte *offline*, acompañada de modelado en Oracle PL/SQL y MongoDB.
-- **🕸️ Arquitectura de Microservicios** — Sistema de 11 microservicios con Spring Boot, Netflix Eureka, API Gateway, Docker y Swagger/OpenAPI.
-- **📊 Análisis Estadístico en Educación Superior** — Modelamiento exploratorio y probabilidades en Python (`pandas`, `numpy`, `matplotlib`, `scipy`).
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">🍰 Pastelería Mil Sabores</h4>
+      <p align="center">
+        <a href="https://github.com/alonsocontreras1234/Proyecto-Pasteleria-Duoc-UC" target="_blank">
+          <img src="https://img.shields.io/badge/Frontend-React_%2B_Vite-0f0c29?style=for-the-badge&logo=react&logoColor=61DAFB" />
+        </a>
+        <a href="https://github.com/FerB22/pasteleria-backend" target="_blank">
+          <img src="https://img.shields.io/badge/Backend-Spring_Boot-0f0c29?style=for-the-badge&logo=springboot&logoColor=6DB33F" />
+        </a>
+      </p>
+      <p>E-commerce full-stack con carrito, reglas de descuento, validación de RUT chileno (Módulo 11) y control de roles con JWT.</p>
+      <details>
+        <summary><b>⚡ Ver mi aporte y stack</b></summary>
+        <br/>
+        • Módulo de productos en backend y frontend.<br/>
+        • Integración vía Axios + Spring Security (JWT).<br/>
+        • Pruebas unitarias con Vitest (44 tests) y JUnit.<br/>
+        • <b>Stack:</b> React, Vite, Bootstrap, Java 21, Spring Boot, MySQL/H2.
+      </details>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">📱 BIOSURApp</h4>
+      <p align="center">
+        <a href="https://github.com/Sebastia1111/Bio-Sur" target="_blank">
+          <img src="https://img.shields.io/badge/Ver_Repositorio-GitHub-0f0c29?style=for-the-badge&logo=github&logoColor=00f5d4" />
+        </a>
+      </p>
+      <p>App Android para supervisores en terreno: registro de horas, equipos, materiales, fotos y GPS con soporte <i>offline</i> y roles.</p>
+      <details>
+        <summary><b>⚡ Ver mi aporte y stack</b></summary>
+        <br/>
+        • Persistencia local con Room y consumo de API con Retrofit.<br/>
+        • Control de acceso (ADMIN, SUPERVISOR, OPERARIO, CLIENTE).<br/>
+        • Modelado en Oracle PL/SQL (paquetes, triggers) y MongoDB.<br/>
+        • <b>Stack:</b> Kotlin, Jetpack Compose, Material 3, Spring Boot.
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">🕸️ Arquitectura de Microservicios</h4>
+      <p align="center">
+        <img src="https://img.shields.io/badge/11_Microservicios-Spring_Cloud-0f0c29?style=for-the-badge&logo=spring&logoColor=6DB33F" />
+      </p>
+      <p>Sistema distribuido escalable con descubrimiento de servicios, enrutamiento centralizado y documentación interactiva.</p>
+      <details>
+        <summary><b>⚡ Ver detalles técnicos</b></summary>
+        <br/>
+        • 11 microservicios independientes en contenedores.<br/>
+        • Service Discovery con Netflix Eureka y API Gateway.<br/>
+        • Documentación de endpoints con Swagger / OpenAPI.<br/>
+        • <b>Stack:</b> Java, Spring Boot, Docker, Eureka.
+      </details>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">📊 Análisis Estadístico</h4>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Data_Science-Python-0f0c29?style=for-the-badge&logo=python&logoColor=3776AB" />
+      </p>
+      <p>Estudio exploratorio y modelamiento estadístico sobre educación superior en Chile: edades, aranceles y probabilidades de matrícula.</p>
+      <details>
+        <summary><b>⚡ Ver detalles técnicos</b></summary>
+        <br/>
+        • Limpieza de datos, tablas de frecuencia y cuantiles.<br/>
+        • Distribuciones de probabilidad y regresión lineal.<br/>
+        • Visualizaciones comparativas por tipo de institución.<br/>
+        • <b>Stack:</b> Python, pandas, numpy, matplotlib, scipy.
+      </details>
+    </td>
+  </tr>
+</table>
 
 ---
 
