@@ -28,21 +28,41 @@
 ### `>_` Stack Tecnológico
 
 <div align="center">
-  <!-- Backend -->
   <img src="https://img.shields.io/badge/Java_21-0f0c29?style=for-the-badge&logo=openjdk&logoColor=00f5d4" />
   <img src="https://img.shields.io/badge/Spring_Boot-0f0c29?style=for-the-badge&logo=springboot&logoColor=6DB33F" />
   <img src="https://img.shields.io/badge/Spring_Security-0f0c29?style=for-the-badge&logo=springsecurity&logoColor=6DB33F" />
   <img src="https://img.shields.io/badge/JWT-0f0c29?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
   <br/>
-  <!-- Frontend -->
   <img src="https://img.shields.io/badge/React-0f0c29?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Vite-0f0c29?style=for-the-badge&logo=vite&logoColor=646CFF" />
   <img src="https://img.shields.io/badge/JavaScript-0f0c29?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
   <img src="https://img.shields.io/badge/Bootstrap-0f0c29?style=for-the-badge&logo=bootstrap&logoColor=7952B3" />
   <br/>
-  <!-- Mobile & Data -->
   <img src="https://img.shields.io/badge/Kotlin-0f0c29?style=for-the-badge&logo=kotlin&logoColor=7F52FF" />
   <img src="https://img.shields.io/badge/Jetpack_Compose-0f0c29?style=for-the-badge&logo=jetpackcompose&logoColor=4285F4" />
   <img src="https://img.shields.io/badge/Python-0f0c29?style=for-the-badge&logo=python&logoColor=3776AB" />
   <img src="https://img.shields.io/badge/Oracle_PL%2FSQL-0f0c29?style=for-the-badge&logo=oracle&logoColor=F80000" />
-  <img src="
+  <img src="https://img.shields.io/badge/MongoDB-0f0c29?style=for-the-badge&logo=mongodb&logoColor=47A248" />
+  <img src="https://img.shields.io/badge/Docker-0f0c29?style=for-the-badge&logo=docker&logoColor=2496ED" />
+</div>
+
+---
+
+### `>_` Proyectos Destacados
+
+- **🍰 Pastelería Mil Sabores (Full-Stack E-Commerce)** — Plataforma con React, Vite, Bootstrap, Axios y Vitest conectada a Spring Boot + JWT. Módulo de productos, validación de RUT (Módulo 11), descuentos y control de roles.
+- **📱 BIOSURApp (Android + Spring Boot)** — App móvil en Kotlin, Jetpack Compose, Room y Retrofit para registro en terreno (horas, equipos, fotos y GPS) con soporte *offline*, acompañada de modelado en Oracle PL/SQL y MongoDB.
+- **🕸️ Arquitectura de Microservicios** — Sistema de 11 microservicios con Spring Boot, Netflix Eureka, API Gateway, Docker y Swagger/OpenAPI.
+- **📊 Análisis Estadístico en Educación Superior** — Modelamiento exploratorio y probabilidades en Python (`pandas`, `numpy`, `matplotlib`, `scipy`).
+
+---
+
+### `>_` Contribuciones
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Montabesz/Montabesz/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Montabesz/Montabesz/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/Montabesz/Montabesz/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</div>
