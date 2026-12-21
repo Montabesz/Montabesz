@@ -1,10 +1,18 @@
 <!-- BOTÓN LINKEDIN SUPERIOR -->
 <div align="center">
+  <h1>Hola, soy Benjamín Montanares 👋</h1>
+  <p><b>Desarrollador Full-Stack & Mobile</b> · Analista Programador en formación</p>
+
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F5D4&center=true&vCenter=true&width=600&lines=Estudiante+de+Analista+Programador+%40+Duoc+UC;Full-Stack%3A+React+%2B+Spring+Boot;Mobile%3A+Kotlin+%2B+Jetpack+Compose;Bases+de+Datos%3A+Oracle+PL%2FSQL+%26+MongoDB" alt="Typing SVG" />
+  </a>
+
+  <br/><br/>
+
   <a href="https://www.linkedin.com/in/benjamin-montanares-20b59744a/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Benjamín_Montanares-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/Conectar_en-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f0c29" alt="LinkedIn" />
   </a>
 </div>
-
 <!-- TEXTO ANIMADO ESTILO TERMINAL -->
 <div align="center">
   <a href="https://git.io/typing-svg">
