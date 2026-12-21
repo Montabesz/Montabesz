@@ -58,17 +58,16 @@
 
 ---
 
-### `>_` Estadísticas en Tiempo Real
+---
+
+### `>_` Contribuciones
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Montabesz&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f5d4&icon_color=00f5d4&include_all_commits=true&count_private=false" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Montabesz&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f5d4" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Montabesz&bg_color=0f0c29&color=00f5d4&line=7F52FF&point=00f5d4&area=true&hide_border=true" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Montabesz/Montabesz/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Montabesz/Montabesz/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/Montabesz/Montabesz/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
 </div>
 
 <!-- BANNER INFERIOR -->
